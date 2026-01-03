@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Class</title>
+</head>
+<body>
+    <a href="https://facebook.com" target="_blank" title="Go to Facebook"
+    onclick="return confirm('Are you sure to go to Facebook?')"><button>Facebook</button></a> <br><br>
+
+    <h1 id="demo"></h1>
+    <h1 id="mylove"></h1>
+    <button onclick="clearInterval(mybabe)">Stop Time</button>
+
+
+    <script type="text/javascript">
+
+        document.getElementById("mylove").innerHTML = "ADEMOLA";
+
+        let mybabe = setInterval(mytimer, 1000);
+        function mytimer(){
+        let today = new Date();
+        document.getElementById("demo").innerHTML=today.toLocaleTimeString();
+
+        }
+
+        let today = new Date();
+        let year = today.getFullYear();
+        let month = today.getMonth();
+        let day = today.getDate();
+        let weekday = today.getDay();
+        let date = today.toLocaleDateString();
+        let date2 = today.toDateString();
+        let time = today.toTimeString();
+        let time2 = today.toLocaleTimeString();
+        
+
+    </script>
+    
+</body>
+</html>

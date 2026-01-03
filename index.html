@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Assignment</title>
+</head>
+<body>
+
+    <script type="text/javascript">
+
+        let fullname = prompt("Enter your full name");
+        let loanamount = prompt ("Enter loan amount");
+        let rate = prompt ("Enter rate");
+        let period = prompt("Enter week(s) of payment");
+        let newrate = Number(rate)/100;
+        let interest = loanamount * newrate ;
+        let amountpayable = Number(loanamount) + (interest);
+        let weeklypay = Number(amountpayable) / (period);
+
+        alert(`Dear ${fullname}, your loan application of N${loanamount}
+was approved at ${rate}% interest rate. Your weekly payback is N${weeklypay} while your total payback is N${amountpayable}. Thanks!`)
+
+    </script>
+    
+</body>
+</html>
